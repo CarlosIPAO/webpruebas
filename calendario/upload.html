@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Subir CSV de clases - IPAO</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="upload-container">
+    <h2>Subir nuevo CSV de clases</h2>
+    <p>El archivo debe tener estas columnas, en este orden y en MAYÚSCULAS:</p>
+    <pre>CURSO,GRUPO,FECHA,HORA_INICIO,HORA_FIN,PROFESOR,PARTE,OBSERVACIONES</pre>
+
+    <form action="upload.php" method="post" enctype="multipart/form-data">
+      <label for="file">Selecciona el archivo CSV:</label>
+      <input type="file" name="file" id="file" accept=".csv" required />
+      <button type="submit">Subir CSV</button>
+    </form>
+
+    <p class="info">
+      Al subir un nuevo CSV:
+      <ul>
+        <li>Se guardará una copia histórica con fecha y hora (clases_YYYY-MM-DD_HH-mm-ss.csv).</li>
+        <li>Se actualizará <strong>clases_actual.csv</strong>, que es el que usan los cursos por defecto.</li>
+      </ul>
+    </p>
+  </div>
+</body>
+</html>

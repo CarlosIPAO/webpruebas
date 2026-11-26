@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Contador de Visitas</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      margin-top: 5px;
+	  width: 200px;
+      height: 100px;
+    }
+    #contador {
+      font-size: 2em;
+      color: #333;
+    }
+  </style>
+</head>
+<body>
+  <h1>Visitas al curso</h1>
+  <div id="contador">Cargando...</div>
+
+  <script>
+    fetch('contador_api.php')
+      .then(response => response.text())
+      .then(data => {
+        document.getElementById('contador').innerText = 'Visitas: ' + data;
+      })
+      .catch(err => {
+        document.getElementById('contador').innerText = 'Error al cargar contador';
+      });
+  </script>
+</body>
+</html>

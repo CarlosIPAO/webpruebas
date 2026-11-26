@@ -1,0 +1,190 @@
+/* Estilo general */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  background: #f3f4f6;
+  color: #222;
+}
+
+/* Contenedor principal */
+#cal-container {
+  max-width: 1100px;
+  margin: 20px auto;
+  background: #ffffff;
+  border-radius: 10px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  min-height: 80vh;
+}
+
+/* Cabecera */
+header {
+  background: linear-gradient(135deg, #c62828, #f44336);
+  color: #fff;
+  padding: 16px 24px;
+}
+
+header h1 {
+  margin: 0 0 4px 0;
+  font-size: 1.4rem;
+  font-weight: 600;
+}
+
+#info {
+  font-size: 0.85rem;
+  opacity: 0.9;
+}
+
+/* Cuerpo principal */
+main {
+  padding: 10px 16px 20px 16px;
+}
+
+/* Pie */
+footer {
+  border-top: 1px solid #eee;
+  padding: 8px 16px 12px 16px;
+  font-size: 0.8rem;
+  color: #666;
+}
+
+/* FullCalendar ajustes */
+.fc {
+  font-family: inherit;
+}
+
+.fc .fc-toolbar.fc-header-toolbar {
+  margin-bottom: 10px;
+}
+
+.fc .fc-toolbar-title {
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: #c62828;
+}
+
+.fc-button {
+  background-color: #e53935 !important;
+  border: none !important;
+  color: #fff !important;
+  text-transform: capitalize;
+  border-radius: 4px !important;
+  padding: 4px 10px !important;
+  box-shadow: none !important;
+}
+
+.fc-button:hover {
+  background-color: #b71c1c !important;
+}
+
+.fc-button:disabled {
+  background-color: #ef9a9a !important;
+  color: #555 !important;
+}
+
+/* Días del calendario */
+.fc-daygrid-day-number {
+  font-size: 0.85rem;
+}
+
+/* Fines de semana con toque rojo muy suave */
+.fc-day-sat,
+.fc-day-sun {
+  background-color: #fff5f5;
+}
+
+/* Hoy resaltado */
+.fc-day-today {
+  background-color: #ffebee !important;
+}
+
+/* Eventos */
+.fc-event {
+  border-radius: 4px !important;
+  border: none !important;
+  padding: 2px 3px;
+  font-size: 0.8rem;
+  background: #d32f2f;
+  color: #fff;
+}
+
+.fc-event:hover {
+  background: #b71c1c;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  #cal-container {
+    margin: 10px;
+    min-height: auto;
+  }
+
+  main {
+    padding: 8px;
+  }
+
+  header {
+    padding: 12px 16px;
+  }
+
+  header h1 {
+    font-size: 1.1rem;
+  }
+
+  .fc .fc-toolbar {
+    flex-direction: column;
+    gap: 6px;
+  }
+}
+
+/* Estilos básicos para el formulario de upload (compartidos) */
+.upload-container {
+  max-width: 600px;
+  margin: 30px auto;
+  background: #ffffff;
+  border-radius: 10px;
+  padding: 20px 24px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+}
+
+.upload-container h2 {
+  margin-top: 0;
+  color: #c62828;
+}
+
+.upload-container label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: 500;
+}
+
+.upload-container input[type="file"] {
+  display: block;
+  margin-bottom: 16px;
+}
+
+.upload-container button {
+  padding: 8px 16px;
+  background-color: #e53935;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.upload-container button:hover {
+  background-color: #b71c1c;
+}
+
+.upload-container .info {
+  font-size: 0.85rem;
+  color: #555;
+  margin-top: 10px;
+}

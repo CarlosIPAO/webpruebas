@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Calendario IPAO</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/fullcalendar@6.1.11/main.min.css">
+
+  <script src="https://cdn.jsdelivr.net/npm/fullcalendar@6.1.11/main.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/fullcalendar@6.1.11/locales-all.min.js"></script>
+
+  <script src="https://cdn.jsdelivr.net/npm/papaparse@5.4.1/papaparse.min.js"></script>
+</head>
+<body>
+  <div id="cal-container">
+    <header>
+      <h1 id="titulo">Calendario IPAO</h1>
+      <div id="info"></div>
+    </header>
+    <main>
+      <div id="calendar"></div>
+    </main>
+    <footer>
+      <small>Navega por meses para ver clases pasadas y futuras.</small>
+    </footer>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
